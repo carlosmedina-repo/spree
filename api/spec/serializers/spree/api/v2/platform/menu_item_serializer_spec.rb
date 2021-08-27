@@ -21,13 +21,18 @@ describe Spree::Api::V2::Platform::MenuItemSerializer do
           id: menu_item.id.to_s,
           type: :menu_item,
           attributes: {
+            code: nil,
             name: menu_item.name,
             subtitle: menu_item.subtitle,
             destination: menu_item.destination,
             new_window: menu_item.new_window,
             item_type: menu_item.item_type,
+            is_child: menu_item.child?,
+            is_container: menu_item.container?,
+            is_leaf: menu_item.leaf?,
+            is_root: menu_item.root?,
+            link: menu_item.link,
             linked_resource_type: menu_item.linked_resource_type,
-            code: menu_item.code,
             lft: menu_item.lft,
             rgt: menu_item.rgt,
             depth: menu_item.depth,
@@ -35,10 +40,10 @@ describe Spree::Api::V2::Platform::MenuItemSerializer do
             updated_at: menu_item.updated_at
           },
           relationships: {
-            image: {
+            icon: {
               data: {
                 id: menu_item.icon.id.to_s,
-                type: :image
+                type: :icon
               }
             },
             menu: {
@@ -77,3 +82,4 @@ describe Spree::Api::V2::Platform::MenuItemSerializer do
     )
   end
 end
+
