@@ -1,11 +1,11 @@
 <%# locals: (f:, field:, locale:) %>
 
 <tr>
-  <td class="text-center"><%= Spree.t(field) %></td>
+  <td><%= Spree.t(field) %></td>
   <td>
     <%= @resource.send(field) %>
   </td>
   <td>
-    <%= f.textarea "#{field}_#{locale}", rows: 5, class: "form-control", data: { controller: 'textarea-autogrow'} %>
+    <%= f.text_area "#{field}_#{locale}", rows: 5, class: "form-control", data: { controller: 'textarea-autogrow'} %>
   </td>
 </tr>
