@@ -89,17 +89,17 @@
     "url": "https://github.com/spree/spree/issues"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^0.6.0",
-    "@changesets/cli": "^2.30.0",
+    "@changesets/changelog-github": "^0.7.0",
+    "@changesets/cli": "^2.31.0",
     "@spree/sdk-core": "workspace:*",
-    "@types/node": "^25.5.2",
-    "@vitest/coverage-v8": "^4.1.4",
-    "msw": "^2.13.2",
+    "@types/node": "^25.8.0",
+    "@vitest/coverage-v8": "^4.1.6",
+    "msw": "^2.14.6",
     "tsup": "^8.5.1",
-    "tsx": "^4.21.0",
-    "typescript": "^6.0.2",
-    "vitest": "^4.1.4",
-    "zod": "^4.3.6"
+    "tsx": "^4.22.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.6",
+    "zod": "^4.4.3"
   },
   "peerDependencies": {
     "typescript": ">=4.7.0",

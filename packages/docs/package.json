@@ -24,7 +24,7 @@
     "clean": "rm -rf dist"
   },
   "devDependencies": {
-    "vitest": "^4.1.4"
+    "vitest": "^4.1.6"
   },
   "engines": {
     "node": ">=18.0.0"
